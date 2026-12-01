@@ -150,8 +150,6 @@ Os gráficos de BER e eficiência dependem de um CSV criado anteriormente pela o
 
 ## Documentação complementar
 
-- [Relatório técnico](docs/RELATORIO_TECNICO_V2.pdf)
-- [Fonte editável do relatório](docs/RELATORIO_TECNICO_V2_EDITAVEL.pptx)
-- [Apresentação](docs/APRESENTACAO_V2.pptx)
-- [Apresentação em PDF](docs/APRESENTACAO_V2.pdf)
+- [Relatório técnico](docs/RELATORIO.pdf)
+- [Apresentação](docs/APRESENTACAO.pdf)
 - [Roteiro de demonstração](docs/GUIA_DEMONSTRACAO.md)
